@@ -1,0 +1,3 @@
+Source: https://huggingface.co/datasets/kaichenxu/scCAFM-data/resolve/main/gene_perturbation_prediction/norman.h5ad
+SHA-256: 1feed9205895a0b108e1c47f1091f5c13b92a5b936b50b09d0c3afe333367501
+File size bytes: 229282124

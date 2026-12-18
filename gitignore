@@ -1,0 +1,8 @@
+data/
+models/
+*.h5ad
+*.part
+*.npz
+.ipynb_checkpoints/
+__pycache__/
+.env
